@@ -1,0 +1,853 @@
+{
+  "generatedAt": "2026-12-19T21:03:32.703Z",
+  "reports": [
+    {
+      "tier": "curated",
+      "mode": "normal",
+      "answers": 3209,
+      "averageGuesses": 3.6540978497974446,
+      "distribution": [
+        0,
+        66,
+        1294,
+        1554,
+        274,
+        21
+      ],
+      "failures": 0,
+      "worstCase": 6,
+      "states": 3402,
+      "slowestStateMs": 86.414708,
+      "overTimeBudget": 0,
+      "failureSamples": [],
+      "elapsedMs": 2048.614875
+    },
+    {
+      "tier": "curated",
+      "mode": "hard",
+      "answers": 3209,
+      "averageGuesses": 3.7812402617637892,
+      "distribution": [
+        1,
+        85,
+        1001,
+        1706,
+        360,
+        56
+      ],
+      "failures": 0,
+      "worstCase": 6,
+      "states": 3285,
+      "slowestStateMs": 104.67783299999974,
+      "overTimeBudget": 0,
+      "failureSamples": [],
+      "elapsedMs": 1124.2222499999998
+    },
+    {
+      "tier": "olson",
+      "mode": "normal",
+      "answers": 2315,
+      "averageGuesses": 3.490280777537797,
+      "distribution": [
+        0,
+        63,
+        1169,
+        978,
+        95,
+        10
+      ],
+      "failures": 0,
+      "worstCase": 6,
+      "states": 2428,
+      "slowestStateMs": 64.32137499999999,
+      "overTimeBudget": 0,
+      "failureSamples": [],
+      "elapsedMs": 1307.4149579999998
+    },
+    {
+      "tier": "olson",
+      "mode": "hard",
+      "answers": 2315,
+      "averageGuesses": 3.5965442764578834,
+      "distribution": [
+        0,
+        91,
+        1028,
+        958,
+        200,
+        38
+      ],
+      "failures": 0,
+      "worstCase": 6,
+      "states": 2382,
+      "slowestStateMs": 213.46283399999993,
+      "overTimeBudget": 0,
+      "failureSamples": [],
+      "elapsedMs": 1075.3904579999999
+    },
+    {
+      "tier": "all",
+      "mode": "normal",
+      "answers": 14855,
+      "averageGuesses": 4.180401942271378,
+      "distribution": [
+        1,
+        62,
+        2366,
+        8006,
+        3618,
+        775
+      ],
+      "failures": 27,
+      "worstCase": null,
+      "states": 16128,
+      "slowestStateMs": 334.9652500000002,
+      "overTimeBudget": 1,
+      "failureSamples": [
+        {
+          "answer": "zings",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 162
+            },
+            {
+              "guess": "mount",
+              "pattern": 27
+            },
+            {
+              "guess": "kidge",
+              "pattern": 60
+            },
+            {
+              "guess": "bhaji",
+              "pattern": 81
+            },
+            {
+              "guess": "gasps",
+              "pattern": 163
+            },
+            {
+              "guess": "wings",
+              "pattern": 240
+            }
+          ],
+          "candidatesLeft": 1
+        },
+        {
+          "answer": "nongs",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 162
+            },
+            {
+              "guess": "mount",
+              "pattern": 33
+            },
+            {
+              "guess": "kingy",
+              "pattern": 72
+            },
+            {
+              "guess": "abjad",
+              "pattern": 0
+            },
+            {
+              "guess": "gasps",
+              "pattern": 163
+            },
+            {
+              "guess": "hongs",
+              "pattern": 240
+            }
+          ],
+          "candidatesLeft": 1
+        },
+        {
+          "answer": "goved",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 54
+            },
+            {
+              "guess": "modin",
+              "pattern": 15
+            },
+            {
+              "guess": "photy",
+              "pattern": 9
+            },
+            {
+              "guess": "oxbow",
+              "pattern": 1
+            },
+            {
+              "guess": "cezve",
+              "pattern": 30
+            },
+            {
+              "guess": "doved",
+              "pattern": 240
+            }
+          ],
+          "candidatesLeft": 1
+        },
+        {
+          "answer": "cowed",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 54
+            },
+            {
+              "guess": "modin",
+              "pattern": 15
+            },
+            {
+              "guess": "photy",
+              "pattern": 9
+            },
+            {
+              "guess": "oxbow",
+              "pattern": 82
+            },
+            {
+              "guess": "ajiva",
+              "pattern": 0
+            },
+            {
+              "guess": "caddy",
+              "pattern": 11
+            }
+          ],
+          "candidatesLeft": 1
+        },
+        {
+          "answer": "dowed",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 54
+            },
+            {
+              "guess": "modin",
+              "pattern": 15
+            },
+            {
+              "guess": "photy",
+              "pattern": 9
+            },
+            {
+              "guess": "oxbow",
+              "pattern": 82
+            },
+            {
+              "guess": "ajiva",
+              "pattern": 0
+            },
+            {
+              "guess": "caddy",
+              "pattern": 36
+            }
+          ],
+          "candidatesLeft": 1
+        },
+        {
+          "answer": "wowed",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 54
+            },
+            {
+              "guess": "modin",
+              "pattern": 15
+            },
+            {
+              "guess": "photy",
+              "pattern": 9
+            },
+            {
+              "guess": "oxbow",
+              "pattern": 82
+            },
+            {
+              "guess": "ajiva",
+              "pattern": 0
+            },
+            {
+              "guess": "caddy",
+              "pattern": 9
+            }
+          ],
+          "candidatesLeft": 1
+        },
+        {
+          "answer": "vangs",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 168
+            },
+            {
+              "guess": "tunic",
+              "pattern": 18
+            },
+            {
+              "guess": "gopak",
+              "pattern": 28
+            },
+            {
+              "guess": "bawdy",
+              "pattern": 6
+            },
+            {
+              "guess": "fehme",
+              "pattern": 0
+            },
+            {
+              "guess": "sangs",
+              "pattern": 240
+            }
+          ],
+          "candidatesLeft": 1
+        },
+        {
+          "answer": "zacks",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 168
+            },
+            {
+              "guess": "tunic",
+              "pattern": 81
+            },
+            {
+              "guess": "chaap",
+              "pattern": 10
+            },
+            {
+              "guess": "bawdy",
+              "pattern": 6
+            },
+            {
+              "guess": "jisms",
+              "pattern": 162
+            },
+            {
+              "guess": "kacks",
+              "pattern": 240
+            }
+          ],
+          "candidatesLeft": 1
+        },
+        {
+          "answer": "sexes",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 216
+            },
+            {
+              "guess": "piton",
+              "pattern": 0
+            },
+            {
+              "guess": "bemud",
+              "pattern": 6
+            },
+            {
+              "guess": "flaxy",
+              "pattern": 27
+            },
+            {
+              "guess": "chawk",
+              "pattern": 0
+            },
+            {
+              "guess": "assez",
+              "pattern": 66
+            }
+          ],
+          "candidatesLeft": 1
+        },
+        {
+          "answer": "vexes",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 216
+            },
+            {
+              "guess": "piton",
+              "pattern": 0
+            },
+            {
+              "guess": "bemud",
+              "pattern": 6
+            },
+            {
+              "guess": "flaxy",
+              "pattern": 27
+            },
+            {
+              "guess": "chawk",
+              "pattern": 0
+            },
+            {
+              "guess": "assez",
+              "pattern": 57
+            }
+          ],
+          "candidatesLeft": 1
+        },
+        {
+          "answer": "zexes",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 216
+            },
+            {
+              "guess": "piton",
+              "pattern": 0
+            },
+            {
+              "guess": "bemud",
+              "pattern": 6
+            },
+            {
+              "guess": "flaxy",
+              "pattern": 27
+            },
+            {
+              "guess": "chawk",
+              "pattern": 0
+            },
+            {
+              "guess": "assez",
+              "pattern": 138
+            }
+          ],
+          "candidatesLeft": 1
+        },
+        {
+          "answer": "soxes",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 216
+            },
+            {
+              "guess": "piton",
+              "pattern": 27
+            },
+            {
+              "guess": "modoc",
+              "pattern": 6
+            },
+            {
+              "guess": "bekah",
+              "pattern": 3
+            },
+            {
+              "guess": "gravy",
+              "pattern": 0
+            },
+            {
+              "guess": "foxes",
+              "pattern": 240
+            }
+          ],
+          "candidatesLeft": 1
+        }
+      ],
+      "elapsedMs": 13329.621000000001
+    },
+    {
+      "tier": "all",
+      "mode": "hard",
+      "answers": 14855,
+      "averageGuesses": 4.299706391628397,
+      "distribution": [
+        1,
+        192,
+        2362,
+        5594,
+        3538,
+        1596
+      ],
+      "failures": 1572,
+      "worstCase": null,
+      "states": 13283,
+      "slowestStateMs": 28.715958000000683,
+      "overTimeBudget": 0,
+      "failureSamples": [
+        {
+          "answer": "kooky",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 0
+            },
+            {
+              "guess": "tonic",
+              "pattern": 6
+            },
+            {
+              "guess": "boody",
+              "pattern": 186
+            },
+            {
+              "guess": "goopy",
+              "pattern": 186
+            },
+            {
+              "guess": "woozy",
+              "pattern": 186
+            },
+            {
+              "guess": "hooky",
+              "pattern": 240
+            }
+          ],
+          "candidatesLeft": 1
+        },
+        {
+          "answer": "goomy",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 0
+            },
+            {
+              "guess": "tonic",
+              "pattern": 6
+            },
+            {
+              "guess": "boody",
+              "pattern": 186
+            },
+            {
+              "guess": "goopy",
+              "pattern": 188
+            },
+            {
+              "guess": "goofy",
+              "pattern": 188
+            },
+            {
+              "guess": "gooky",
+              "pattern": 188
+            }
+          ],
+          "candidatesLeft": 1
+        },
+        {
+          "answer": "poovy",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 0
+            },
+            {
+              "guess": "tonic",
+              "pattern": 6
+            },
+            {
+              "guess": "boody",
+              "pattern": 186
+            },
+            {
+              "guess": "goopy",
+              "pattern": 213
+            },
+            {
+              "guess": "poofy",
+              "pattern": 188
+            },
+            {
+              "guess": "poohy",
+              "pattern": 188
+            }
+          ],
+          "candidatesLeft": 1
+        },
+        {
+          "answer": "mommy",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 0
+            },
+            {
+              "guess": "tonic",
+              "pattern": 6
+            },
+            {
+              "guess": "boody",
+              "pattern": 168
+            },
+            {
+              "guess": "moppy",
+              "pattern": 170
+            },
+            {
+              "guess": "moggy",
+              "pattern": 170
+            },
+            {
+              "guess": "mokky",
+              "pattern": 170
+            }
+          ],
+          "candidatesLeft": 1
+        },
+        {
+          "answer": "pozzy",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 0
+            },
+            {
+              "guess": "tonic",
+              "pattern": 6
+            },
+            {
+              "guess": "boody",
+              "pattern": 168
+            },
+            {
+              "guess": "moppy",
+              "pattern": 177
+            },
+            {
+              "guess": "poggy",
+              "pattern": 170
+            },
+            {
+              "guess": "poufy",
+              "pattern": 170
+            }
+          ],
+          "candidatesLeft": 1
+        },
+        {
+          "answer": "booky",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 0
+            },
+            {
+              "guess": "tonic",
+              "pattern": 6
+            },
+            {
+              "guess": "boody",
+              "pattern": 188
+            },
+            {
+              "guess": "booby",
+              "pattern": 188
+            },
+            {
+              "guess": "boofy",
+              "pattern": 188
+            },
+            {
+              "guess": "boogy",
+              "pattern": 188
+            }
+          ],
+          "candidatesLeft": 3
+        },
+        {
+          "answer": "boomy",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 0
+            },
+            {
+              "guess": "tonic",
+              "pattern": 6
+            },
+            {
+              "guess": "boody",
+              "pattern": 188
+            },
+            {
+              "guess": "booby",
+              "pattern": 188
+            },
+            {
+              "guess": "boofy",
+              "pattern": 188
+            },
+            {
+              "guess": "boogy",
+              "pattern": 188
+            }
+          ],
+          "candidatesLeft": 3
+        },
+        {
+          "answer": "boozy",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 0
+            },
+            {
+              "guess": "tonic",
+              "pattern": 6
+            },
+            {
+              "guess": "boody",
+              "pattern": 188
+            },
+            {
+              "guess": "booby",
+              "pattern": 188
+            },
+            {
+              "guess": "boofy",
+              "pattern": 188
+            },
+            {
+              "guess": "boogy",
+              "pattern": 188
+            }
+          ],
+          "candidatesLeft": 3
+        },
+        {
+          "answer": "hoody",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 0
+            },
+            {
+              "guess": "tonic",
+              "pattern": 6
+            },
+            {
+              "guess": "boody",
+              "pattern": 240
+            },
+            {
+              "guess": "doody",
+              "pattern": 240
+            },
+            {
+              "guess": "foody",
+              "pattern": 240
+            },
+            {
+              "guess": "goody",
+              "pattern": 240
+            }
+          ],
+          "candidatesLeft": 3
+        },
+        {
+          "answer": "moody",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 0
+            },
+            {
+              "guess": "tonic",
+              "pattern": 6
+            },
+            {
+              "guess": "boody",
+              "pattern": 240
+            },
+            {
+              "guess": "doody",
+              "pattern": 240
+            },
+            {
+              "guess": "foody",
+              "pattern": 240
+            },
+            {
+              "guess": "goody",
+              "pattern": 240
+            }
+          ],
+          "candidatesLeft": 3
+        },
+        {
+          "answer": "woody",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 0
+            },
+            {
+              "guess": "tonic",
+              "pattern": 6
+            },
+            {
+              "guess": "boody",
+              "pattern": 240
+            },
+            {
+              "guess": "doody",
+              "pattern": 240
+            },
+            {
+              "guess": "foody",
+              "pattern": 240
+            },
+            {
+              "guess": "goody",
+              "pattern": 240
+            }
+          ],
+          "candidatesLeft": 3
+        },
+        {
+          "answer": "pobby",
+          "rows": [
+            {
+              "guess": "lares",
+              "pattern": 0
+            },
+            {
+              "guess": "tonic",
+              "pattern": 6
+            },
+            {
+              "guess": "boody",
+              "pattern": 169
+            },
+            {
+              "guess": "gobby",
+              "pattern": 240
+            },
+            {
+              "guess": "hobby",
+              "pattern": 240
+            },
+            {
+              "guess": "mobby",
+              "pattern": 240
+            }
+          ],
+          "candidatesLeft": 2
+        }
+      ],
+      "elapsedMs": 8734.96025
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-12-19T19:55:55.811Z",
+  "observedThrough": "2026-12-19",
+  "counts": {
+    "allowedGuesses": 14855,
+    "curated": 3209,
+    "olson": 2315,
+    "observedEntries": 2010,
+    "observedUnique": 1977
+  },
+  "sources": {
+    "nytAnswers": "https://www.nytimes.com/svc/wordle/v2/YYYY-MM-DD.json (dates <= today, America/New_York)",
+    "curatedAnswers": "https://raw.githubusercontent.com/WordGamesBot/wordgamesbot.github.io/main/WordLists/NYT/Answers_with_ED.js",
+    "allowedGuesses": "https://raw.githubusercontent.com/WordGamesBot/wordgamesbot.github.io/main/WordLists/NYT/Words.js",
+    "allowedGuessesFallback": "https://raw.githubusercontent.com/tabatkins/wordle-list/main/words",
+    "olsonOriginalAnswers": "https://jonathanolson.net/wordle-solver/data/targetWords.js"
+  }
+}
